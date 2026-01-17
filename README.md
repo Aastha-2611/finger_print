@@ -39,4 +39,4 @@ A Flutter biometric capture app demonstrating Clean Architecture and Riverpod.
 - **Domain Layer**: Entities (`ScanResult`, `QualityStatus`), Repositories (Interface), UseCases (`ScanFingerprint`).
 - **Data Layer**: DataSources (`CameraDataSource`), Repository Implementation.
 - **Presentation Layer**: Riverpod Providers (`ScannerNotifier`), Screens (`ScannerScreen`), Widgets (`CameraPreviewWidget`, `FingerprintGuidePainter`).
-- **Core**: Services (`ImageProcessorIsolate` using `opencv_dart`).
+- **Core**: Services (`ImageProcessorIsolate` using `opencv_dart`).# finger_print
